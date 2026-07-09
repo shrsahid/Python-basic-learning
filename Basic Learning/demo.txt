@@ -1,0 +1,3 @@
+I will learn Javascript from next week
+Then I will move to nodejs
+After this maybe focus on java with DSA
